@@ -102,7 +102,7 @@ def execute_command(option):
 
 def display_menu():
     prompting = True
-    option
+    option = -1
     while prompting:
         menu_text = """RLE Menu
 --------
@@ -124,7 +124,6 @@ def display_menu():
             prompting = False
         except ValueError as err:
             print("Error: please chose a valid option") 
-            return -1
     return option
 
 
